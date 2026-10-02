@@ -93,27 +93,13 @@ https://youtu.be/9rUNJbUI3MU
 
 # Templates and Other Code
 
-## External Resources
-
-| Resource | How it was used | What I changed or wrote |
-|---|---|---|
-| [Resource name] | [Explain how it was used] | [Explain your changes] |
-| [Resource name] | [Explain how it was used] | [Explain your changes] |
-| [Resource name] | [Explain how it was used] | [Explain your changes] |
-
-## React
-
-[Explain how React was used in the project.]
 
 ## Bootstrap
 
-[Explain which Bootstrap CSS classes, components, or examples were used.]
+https://www.w3schools.com/bootstrap5/bootstrap_get_started.php
 
-[Explain what you modified or wrote yourself.]
 
-## Vite
-
-[Explain how Vite was used to run and build the React application.]
+I copied 
 
 ## AI Tools
 
@@ -131,6 +117,8 @@ After getting the layout created, Small changes were made by me to things such a
 
 Codex auto generated text supported me through the project when creating the app.jsx file. 
     The Autocomplete was used to help fix some of the react portion of the code.
-Codex also assisted me keep [bootstrap] consistency throughout the the project.
+Codex also assisted me keep bootstrap usage consistency throughout the the project.
 
+# References
 
+[1] W3Schools, “Bootstrap 5 Get Started,” W3Schools. [Online]. Available: https://www.w3schools.com/bootstrap5/bootstrap_get_started.php.
