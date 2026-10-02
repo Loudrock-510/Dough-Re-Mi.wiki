@@ -2,7 +2,7 @@
 
 ## Deployed Website
 
-[[Paste your deployed website URL here]](http://doughremi.nathanpanopio.com/)
+(http://doughremi.nathanpanopio.com/)
 
 ## Application Architecture
 
@@ -37,7 +37,7 @@
 
 ## HTML Validation
 
-!!![alt](https://media.discordapp.net/attachments/758408248134729752/1555698424492589086/validation.png?backend=b2&ex=6ac1788f&is=6ac0270f&hm=bad5a95d6436a7c8c91e4d74af264cba20ed1a1810b0fb9b4a81505218643884&=&format=webp&quality=lossless)
+![alt](https://media.discordapp.net/attachments/758408248134729752/1555698424492589086/validation.png?backend=b2&ex=6ac1788f&is=6ac0270f&hm=bad5a95d6436a7c8c91e4d74af264cba20ed1a1810b0fb9b4a81505218643884&=&format=webp&quality=lossless)
 
 ## CSS Validation
 
