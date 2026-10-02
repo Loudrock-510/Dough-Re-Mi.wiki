@@ -40,17 +40,7 @@ http://doughremi.nathanpanopio.com/
 
 # Mobile Ready Demo
 
-## Larger Screen
-
-![Desktop screenshot]([Paste desktop screenshot URL here])
-
-[Describe how the website appears at a larger resolution.]
-
-## Smaller Screen
-
-![Mobile screenshot]([Paste mobile screenshot URL here])
-
-[Describe how the website changes at a smaller resolution.]
+https://youtu.be/ybm4JNBJxpk
 
 ## Bootstrap Responsive Grid
 
@@ -76,7 +66,7 @@ http://doughremi.nathanpanopio.com/
 
 ## Video Link
 
-[Paste your YouTube or GitHub video URL here]
+https://youtu.be/9rUNJbUI3MU
 
 ## Demonstration Steps
 
