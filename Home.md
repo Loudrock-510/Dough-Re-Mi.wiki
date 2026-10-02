@@ -117,22 +117,20 @@ https://youtu.be/9rUNJbUI3MU
 
 ## AI Tools
 
-[Explain specifically how AI tools were used during development.]
 
-[Describe which parts were generated, explained, debugged, or revised with AI assistance.]
+These task were offloaded to AI to save time
 
-[Describe which parts you reviewed, tested, modified, or wrote yourself.]
+The images are sourced through AI
+Given attributes, AI generated the product.json file to fill in prices, macros and other data.
 
-## Original Code
+AI used to support me
 
-[Identify the components, CSS, product data, validation logic, cart logic, and other code you created or modified.]
+After creating a barebones running website, AI helped me create the style.css file and made changes to the site pages. 
+The design for each page was modeled out on paper and imputed in chat gpt with my .jsx files I create.
+After getting the layout created, Small changes were made by me to things such as colors, spacing and ensuring everything was viewable on mobile.
 
----
+Codex auto generated text supported me through the project when creating the app.jsx file. 
+    The Autocomplete was used to help fix some of the react portion of the code.
+Codex also assisted me keep [bootstrap] consistency throughout the the project.
 
-# References
 
-[1] [Author or Organization], “[Title],” [Website], [Date]. [Online]. Available: [URL]. [Accessed: Month Day, Year].
-
-[2] [Author or Organization], “[Title],” [Website], [Date]. [Online]. Available: [URL]. [Accessed: Month Day, Year].
-
-[3] [Author or Organization], “[Title],” [Website], [Date]. [Online]. Available: [URL]. [Accessed: Month Day, Year].
