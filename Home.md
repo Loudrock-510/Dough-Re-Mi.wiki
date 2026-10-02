@@ -48,14 +48,6 @@ https://youtu.be/ybm4JNBJxpk
 
 [Explain how columns change between larger and smaller screen sizes.]
 
-## Bootstrap Utility Classes
-
-[Explain which Bootstrap utility classes were used for spacing, alignment, text, sizing, or layout.]
-
-## Responsive Navigation
-
-[Explain how the Bootstrap navbar changes into a collapsible menu on smaller screens.]
-
 ## Custom Responsive Code
 
 [Explain any custom CSS media queries or React/JavaScript code used for responsiveness.]
@@ -68,41 +60,17 @@ https://youtu.be/ybm4JNBJxpk
 
 https://youtu.be/9rUNJbUI3MU
 
-## Demonstration Steps
-
-1. [Describe submitting the form with every field empty.]
-2. [Describe the validation messages that appear.]
-3. [Describe submitting the form with partial information.]
-4. [Describe the validation messages for incomplete or invalid information.]
-5. [Describe completing all required information.]
-6. [Describe the successful validation message.]
-
-## Client-Side Validation
-
-[Explain how the form is validated in the browser using JavaScript and React.]
-
-[Explain which fields are required.]
-
-[Explain how email, password, address, and phone values are checked.]
-
-## Account Limitations
-
-[Explain that this is a front-end demonstration and does not connect to a database or create a real account.]
-
 ---
 
 # Templates and Other Code
-
 
 ## Bootstrap
 
 https://www.w3schools.com/bootstrap5/bootstrap_get_started.php
 
-
-I copied 
+I used the example as a template for my grid in my project, editing the size to best fit the page
 
 ## AI Tools
-
 
 These task were offloaded to AI to save time
 
