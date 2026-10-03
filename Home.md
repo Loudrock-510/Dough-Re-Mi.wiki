@@ -8,13 +8,13 @@ http://doughremi.nathanpanopio.com/
 
 Dough Re Mi is a React single-page application. The entire website loads through one main HTML file and React dynamically changes the content displayed on the page without loading separate HTML pages.
 
-The `index.html` file contains the root element where the React application is mounted. The `src/main.jsx` file loads React, Bootstrap, the custom CSS, and the main `App` component.
+The `index.html` file contains the root element where the React application is placed. The `src/main.jsx` file loads React, Bootstrap, the custom CSS, and the main `App` component.
 
 The `App.jsx` component manages the main application state, including the current view, selected product, shopping cart, and selected product options. It uses conditional rendering to display the Home, Shop, Product Detail, Account, Create Account, or Cart view.
 
 Product information is stored in `src/data/products.json`. The data is passed to `ProductList`, which uses `.map()` to create a `ProductCard` for each product. When a product is selected, the selected product is passed to `ProductDetailView`.
 
-The application runs entirely in the browser. It does not use a database, Express server, Node.js backend, or payment system.
+The application runs entirely in the browser.
 
 ## React Components
 
@@ -35,10 +35,11 @@ The application runs entirely in the browser. It does not use a database, Expres
 
 ## CSS and React Functionality
 
-[Describe the major CSS design choices.]
+React’s `useState` hook is used to manage the application’s changing information. The main `App` component stores the current view, selected product, cart items, and selected product options.
 
-[Describe React state, event handling, conditional rendering, cart functionality, and form validation.]
+The cart is stored in the `cartItems` state array. The cart count and subtotal are calculated from the current cart state instead of being stored as separate global variables. Product options such as size, flavor, and quantity are also stored in React state before an item is added to the cart.
 
+The account and create-account forms use state to store the user’s input, validation errors, success messages, and sign-in messages. The product list uses state to keep track of the current pagination page.
 ---
 
 # Validation
