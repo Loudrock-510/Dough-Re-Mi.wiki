@@ -6,24 +6,32 @@ http://doughremi.nathanpanopio.com/
 
 ## Application Architecture
 
-[Describe that the project is a React single-page application.]
+Dough Re Mi is a React single-page application. The entire website loads through one main HTML file and React dynamically changes the content displayed on the page without loading separate HTML pages.
 
-[Explain how index.html loads React and how App.jsx controls the different views.]
+The `index.html` file contains the root element where the React application is mounted. The `src/main.jsx` file loads React, Bootstrap, the custom CSS, and the main `App` component.
+
+The `App.jsx` component manages the main application state, including the current view, selected product, shopping cart, and selected product options. It uses conditional rendering to display the Home, Shop, Product Detail, Account, Create Account, or Cart view.
+
+Product information is stored in `src/data/products.json`. The data is passed to `ProductList`, which uses `.map()` to create a `ProductCard` for each product. When a product is selected, the selected product is passed to `ProductDetailView`.
+
+The application runs entirely in the browser. It does not use a database, Express server, Node.js backend, or payment system.
 
 ## React Components
 
 | Component | Purpose |
 |---|---|
-| [Component name] | [Explain what it does] |
-| [Component name] | [Explain what it does] |
-| [Component name] | [Explain what it does] |
-| [Component name] | [Explain what it does] |
-
-## Product Data
-
-[Explain where products.json is located and how the products are loaded.]
-
-[Explain how ProductList uses .map() to create ProductCard components.]
+| `App` | Controls the main application state, switches between views, manages the shopping cart, calculates the cart count and subtotal, and passes data to other components. |
+| `Navigation` | Displays the Dough Re Mi brand, navigation buttons, responsive Bootstrap menu, and the current shopping cart count. |
+| `HomeView` | Displays the bakery introduction, hero image, featured products, store information, and buttons that navigate to other views. |
+| `ShopView` | Displays the bakery product catalog and passes the product collection to `ProductList`. |
+| `ProductList` | Receives the complete product collection, handles pagination, and uses `.map()` to create one `ProductCard` for each product. |
+| `ProductCard` | Displays one product’s image, name, category, description, price, sale label, and rating. Clicking the card opens the product detail view. |
+| `ProductDetailView` | Displays detailed product information, ingredients, macros, sizes, flavors, stock information, quantity controls, and the Add to Cart button. |
+| `Cart` | Displays the current shopping cart, cart items, item count, subtotal, and an empty-cart message when no products have been added. |
+| `CartItem` | Displays one item in the cart, including its image, selected options, quantity, unit price, line total, increase and decrease buttons, and remove button. |
+| `AccountView` | Displays the sign-in form and performs client-side validation for the email and password fields. |
+| `CreateAccountView` | Displays the account creation form and validates the username, email, password, address, and phone fields. |
+| `Footer` | Displays the Dough Re Mi footer and a button that returns the user to the Home view. |
 
 ## CSS and React Functionality
 
