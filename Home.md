@@ -54,15 +54,7 @@ https://youtu.be/ybm4JNBJxpk
 
 ## Bootstrap Responsive Grid
 
-[Explain which Bootstrap grid classes were used.]
-
-[Explain how columns change between larger and smaller screen sizes.]
-
-## Custom Responsive Code
-
-[Explain any custom CSS media queries or React/JavaScript code used for responsiveness.]
-
----
+The project uses Bootstrap’s responsive grid system to organize the page layout. The main layout containers use the `container` class, while rows use classes such as `row`, `g-4`, and `g-5` to organize content and add consistent spacing.
 
 # Create Account Demo
 
