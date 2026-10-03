@@ -40,6 +40,7 @@ React’s `useState` hook is used to manage the application’s changing informa
 The cart is stored in the `cartItems` state array. The cart count and subtotal are calculated from the current cart state instead of being stored as separate global variables. Product options such as size, flavor, and quantity are also stored in React state before an item is added to the cart.
 
 The account and create-account forms use state to store the user’s input, validation errors, success messages, and sign-in messages. The product list uses state to keep track of the current pagination page.
+
 ---
 
 # Validation
